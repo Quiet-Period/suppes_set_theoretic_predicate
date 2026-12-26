@@ -1,6 +1,6 @@
 # Predicate artifacts and vector embeddings
 
-> This was generated using AI to help estimate the value of such a technique as **Vector Embedding Optimization**.
+> This document was generated using AI to help estimate the value of such a technique as **Vector Embedding Optimization**.
 
 ## Finding
 
