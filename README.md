@@ -44,6 +44,10 @@ A second example is also provided emphasizing the Predicate formulation.
 
 > Both approaches are summarized through Artificial Intelligence [here](./_docs/TWO_APPROACHES.md).
 
+An illustrative character-count and embedding-cost comparison, with a
+retrieval-quality evaluation design, is available in
+[`_embeddings`](_embeddings/MEASURING_BENEFITS.md).
+
 ### Run the compatibility check with Docker
 
 From the repository root, build and run the image for a quick local integration-style test and proof of concept:
