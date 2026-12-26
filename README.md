@@ -19,7 +19,7 @@ An earlier incarnation of this idea was pitched to [DARPA Score](https://www.dar
 
 The main utility of such a technique/approach is the ability to succinctly represent complex technical documents, theories, and findings for immediate verification. For this reason, **Set Theoretic Predicates** are useful:
 1. not only for establishing the veracity of an experiment, experimental result, paper, or scientific finding
-1. but also for the data and representation compression benefits. Vast textual corpuses can be succinctly expressed as tidy formal artifacts (dispensing with the expository fluff where needed).
+1. but also for the data and representation compression benefits. Vast textual corpuses can be succinctly expressed as tidy formal artifacts (dispensing with the expository fluff where needed) with the aim to reduce LLM Token cost, improve Vector Embeddings, etc.
 
 > Prior obstacles have been mitigated by advancements in **Document Understanding**, **Machine Learning**, and **Unsupervised Learning**.
 
